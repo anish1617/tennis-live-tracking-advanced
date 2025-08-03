@@ -1,0 +1,36 @@
+# Tennis Player Tracker - Model Configuration
+
+# Model settings
+model:
+  name: "yolov8n.pt"           # YOLO model file name
+  path: "data/models/"         # Directory where models are stored
+  confidence: 0.5              # Detection confidence threshold (0.0-1.0)
+  device: "cpu"                # Device to run on: "cpu" or "cuda" for GPU
+
+# Player tracking settings
+player_tracking:
+  max_players: 2               # Maximum number of players to track
+  min_movement_threshold: 5.0  # Minimum movement to consider player active
+  min_court_area_ratio: 0.1    # Minimum size relative to frame
+  edge_margin: 0.1             # Margin from frame edges to filter spectators
+  history_frames: 30           # Number of frames to keep in movement history
+  trail_length: 10             # Number of points to show in movement trail
+
+# Detection filtering
+filtering:
+  conf_threshold: 0.5          # Confidence threshold for detections
+  size_filter: true            # Enable size-based filtering
+  position_filter: true        # Enable position-based filtering
+  movement_filter: true        # Enable movement-based filtering
+
+# Visualization settings
+visualization:
+  show_confidence: true        # Display confidence scores
+  show_track_id: true         # Display tracking IDs
+  show_movement_score: true    # Display movement scores
+  show_trails: true           # Show movement trails
+  player_colors:              # Colors for different players
+    - [0, 255, 0]             # Green for Player 1
+    - [255, 0, 0]             # Red for Player 2
+  line_thickness: 2           # Thickness of bounding box lines
+  font_size: 0.6              # Font size for text annotations

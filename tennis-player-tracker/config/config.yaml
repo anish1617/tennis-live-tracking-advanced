@@ -1,0 +1,6 @@
+model_path: "path/to/yolo/model.pt"
+video_input_path: "data/input/tennis_match.mp4"
+video_output_path: "data/output/tracked_tennis_match.mp4"
+detection_confidence_threshold: 0.5
+tracking_max_age: 5
+tracking_min_hits: 3
